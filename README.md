@@ -2,9 +2,14 @@
 
 Repositório de atualizações do aplicativo.
 
-**Versão atual:** [1.1.7](Prime-OMNI-CHANNEL-1.1.7.exe), de 30/12/2026
+**Versão atual:** [1.1.8](Prime-OMNI-CHANNEL-1.1.8.exe), de 30/12/2026
 
 ## O que mudou
+
+### 1.1.8 (30/12/2026)
+
+**Geral**
+- Melhorias no acompanhamento técnico do aplicativo pelo suporte.
 
 ### 1.1.7 (30/12/2026)
 
@@ -48,7 +53,8 @@ Repositório de atualizações do aplicativo.
 
 | Versão | Data | Executável |
 |---|---|---|
-| **1.1.7** (atual) | 30/12/2026 | [Baixar](Prime-OMNI-CHANNEL-1.1.7.exe) |
+| **1.1.8** (atual) | 30/12/2026 | [Baixar](Prime-OMNI-CHANNEL-1.1.8.exe) |
+| 1.1.7 | 30/12/2026 | [Baixar](versoes-anteriores/Prime-OMNI-CHANNEL-1.1.7.exe) |
 | 1.1.6 | 30/12/2026 | [Baixar](versoes-anteriores/Prime-OMNI-CHANNEL-1.1.6.exe) |
 | 1.1.5 | 30/12/2026 | [Baixar](versoes-anteriores/Prime-OMNI-CHANNEL-1.1.5.exe) |
 | 1.1.4 | 30/12/2026 | [Baixar](versoes-anteriores/Prime-OMNI-CHANNEL-1.1.4.exe) |
