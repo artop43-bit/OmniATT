@@ -1,8 +1,8 @@
 {
   "produto": "Prime- OMNI CHANNEL",
-  "versao": "1.1.6",
-  "url": "https://raw.githubusercontent.com/artop43-bit/OmniATT/main/Prime-OMNI-CHANNEL-1.1.6.exe",
-  "sha256": "ac558144623f27508992501e56c647f513635ed42c6fe215d49debc25c84617a",
-  "notas": "Correções visuais.",
+  "versao": "1.1.7",
+  "url": "https://raw.githubusercontent.com/artop43-bit/OmniATT/main/Prime-OMNI-CHANNEL-1.1.7.exe",
+  "sha256": "453ce25a6fa0c93fee4739bce614c3613770b5bbb92cbb130a68e59e416d329b",
+  "notas": "Mensagens agendadas no WhatsApp agora entram no atendimento na hora marcada, com o conteúdo completo.",
   "obrigatoria": false
 }
