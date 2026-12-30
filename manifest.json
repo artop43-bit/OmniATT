@@ -1,8 +1,8 @@
 {
   "produto": "Prime- OMNI CHANNEL",
-  "versao": "1.1.8",
-  "url": "https://raw.githubusercontent.com/artop43-bit/OmniATT/main/Prime-OMNI-CHANNEL-1.1.8.exe",
-  "sha256": "75575c6f2b0c59b055fbdc744bdfc418e511f93394d0a9b1243a445544932228",
+  "versao": "1.1.9",
+  "url": "https://raw.githubusercontent.com/artop43-bit/OmniATT/main/Prime-OMNI-CHANNEL-1.1.9.exe",
+  "sha256": "3952e629391ee1036f26858b39edf5ad584c72023e787dd3e4f9a29cc7a7922d",
   "notas": "Melhorias no acompanhamento técnico do aplicativo pelo suporte.",
   "obrigatoria": false
 }
